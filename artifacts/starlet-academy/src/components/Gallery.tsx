@@ -37,6 +37,7 @@ const images = [
   { id: 32, src: new URL('@assets/IMG_3357_1783116603677.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
   { id: 33, src: new URL('@assets/SBAG0342_1783116603677.PNG', import.meta.url).href, aspect: 'aspect-[3/4]' },
   { id: 34, src: new URL('@assets/IMG_3299_1783116603674.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 35, src: new URL('@assets/IMG_3217_1783117923717.JPG', import.meta.url).href, aspect: 'aspect-[4/3] md:col-span-2' },
 ];
 
 export default function Gallery() {

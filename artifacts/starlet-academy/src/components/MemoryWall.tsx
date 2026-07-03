@@ -21,6 +21,10 @@ const videoFiles = [
   new URL('@assets/WXWJ4733_1783115146890.MP4', import.meta.url).href,
   new URL('@assets/XMJC7423_1783115146895.MP4', import.meta.url).href,
   new URL('@assets/HWPS6066_1783115146897.MP4', import.meta.url).href,
+  new URL('@assets/HPZR2541_1783117923717.MP4', import.meta.url).href,
+  new URL('@assets/KPOF9969_1783117923718.MP4', import.meta.url).href,
+  new URL('@assets/QCSS2670_1783117923718.MP4', import.meta.url).href,
+  new URL('@assets/YAJA4523_1783117923719.MP4', import.meta.url).href,
 ];
 
 function VideoCard({ src }: { src: string }) {
