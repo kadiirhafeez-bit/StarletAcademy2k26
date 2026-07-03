@@ -10,6 +10,7 @@ import Gallery from '@/components/Gallery';
 import MemoryWall from '@/components/MemoryWall';
 import Story from '@/components/Story';
 import Footer from '@/components/Footer';
+import PhoneBooth from '@/components/PhoneBooth';
 
 const queryClient = new QueryClient();
 
@@ -21,6 +22,7 @@ function Home() {
       <MemoryWall />
       <Story />
       <Footer />
+      <PhoneBooth />
     </main>
   );
 }
