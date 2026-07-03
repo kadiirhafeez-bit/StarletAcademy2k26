@@ -9,7 +9,6 @@ import Hero from '@/components/Hero';
 import Gallery from '@/components/Gallery';
 import MemoryWall from '@/components/MemoryWall';
 import Story from '@/components/Story';
-import Countdown from '@/components/Countdown';
 import Footer from '@/components/Footer';
 
 const queryClient = new QueryClient();
@@ -21,7 +20,6 @@ function Home() {
       <Gallery />
       <MemoryWall />
       <Story />
-      <Countdown />
       <Footer />
     </main>
   );
