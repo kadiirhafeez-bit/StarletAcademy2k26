@@ -22,6 +22,21 @@ const images = [
   { id: 17, src: new URL('@assets/IMG_3417_1783114732866.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
   { id: 18, src: new URL('@assets/IMG_3421_1783114751713.PNG', import.meta.url).href, aspect: 'aspect-[3/4]' },
   { id: 19, src: new URL('@assets/IMG_3420_1783114772730.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 20, src: new URL('@assets/IMG_3408_1783116506679.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 21, src: new URL('@assets/IMG_3411_1783116506682.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 22, src: new URL('@assets/IMG_3412_1783116506683.JPG', import.meta.url).href, aspect: 'aspect-[3/4] md:row-span-2' },
+  { id: 23, src: new URL('@assets/IMG_3414_1783116506684.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 24, src: new URL('@assets/IMG_3415_1783116506684.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 25, src: new URL('@assets/IMG_3416_1783116506685.JPG', import.meta.url).href, aspect: 'aspect-square md:col-span-2' },
+  { id: 26, src: new URL('@assets/IMG_3418_1783116506686.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 27, src: new URL('@assets/IMG_3326_1783116603675.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 28, src: new URL('@assets/IMG_3337_1783116603675.JPG', import.meta.url).href, aspect: 'aspect-[3/4] md:row-span-2' },
+  { id: 29, src: new URL('@assets/IMG_3342_1783116603675.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 30, src: new URL('@assets/IMG_3344_1783116603676.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 31, src: new URL('@assets/IMG_3355_1783116603676.JPG', import.meta.url).href, aspect: 'aspect-square md:col-span-2' },
+  { id: 32, src: new URL('@assets/IMG_3357_1783116603677.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 33, src: new URL('@assets/SBAG0342_1783116603677.PNG', import.meta.url).href, aspect: 'aspect-[3/4]' },
+  { id: 34, src: new URL('@assets/IMG_3299_1783116603674.JPG', import.meta.url).href, aspect: 'aspect-[3/4]' },
 ];
 
 export default function Gallery() {
